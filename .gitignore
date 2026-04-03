@@ -1,4 +1,9 @@
-"db.sqlite3"  
-"__pycache__/"  
-"*.pyc"  
-"venv/" 
+venv/
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+*.egg-info/
+dist/
+.env
+.DS_Store
